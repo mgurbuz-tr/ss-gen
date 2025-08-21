@@ -5,6 +5,10 @@ A Next.js-based tool to quickly produce modern screenshots for the Apple App Sto
 ### Attribution and Foundation
 This project is built on top of an open-source foundation and was inspired by the App Store Screenshot Generator. See: [storesnaps.com](https://www.storesnaps.com) ([source](https://www.storesnaps.com/)).
 
+
+![alt text](screenshot.png "App Screens")
+
+
 ### What’s New in This Repository
 - **Multi-screen workspace**: Add/remove multiple screens in one project and preview side by side.
 - **Persistent session**: Your settings and screens are saved in the browser; resume later with a **Continue/Start over** flow.
