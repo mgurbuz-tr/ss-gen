@@ -59,6 +59,7 @@ type OpenPanels = {
   upload: boolean;
   overlays: boolean;
   deviceSettings: boolean;
+  backgroundSettings: boolean;
 };
 
 type AppState = {
@@ -121,14 +122,14 @@ export const useAppStore = create<AppState>()(persist<AppState>((set, get) => ({
   screens: [createInitialScreen("iphone16promax")],
   activeIndex: 0,
   uploadedImages: [],
-  openPanels: { device: true, marketing: true, upload: true, overlays: false, deviceSettings: false },
+  openPanels: { device: true, marketing: true, upload: true, overlays: false, deviceSettings: false, backgroundSettings: false },
 
   resetAll: () => {
     set({
       screens: [createInitialScreen("iphone16promax")],
       activeIndex: 0,
       uploadedImages: [],
-      openPanels: { device: true, marketing: true, upload: true, overlays: false, deviceSettings: false },
+      openPanels: { device: true, marketing: true, upload: true, overlays: false, deviceSettings: false, backgroundSettings: false },
     });
   },
 

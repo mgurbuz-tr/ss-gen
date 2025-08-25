@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
-    "start": "next start",
+    "prestart": "next build",
+    "start": "npx --yes serve@latest out -l 3434",
     "lint": "next lint"
   },
   "dependencies": {

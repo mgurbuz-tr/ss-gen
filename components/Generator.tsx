@@ -14,6 +14,7 @@ import TextsAccordion from "@/components/accordions/TextsAccordion";
 import UploadAccordion from "@/components/accordions/UploadAccordion";
 import OverlaysAccordion from "@/components/accordions/OverlaysAccordion";
 import DeviceSettingsAccordion from "@/components/accordions/DeviceSettingsAccordion";
+import BackgroundSettingsAccordion from "@/components/accordions/BackgroundSettingsAccordion";
 import { useAppStore, DeviceType, PERSIST_KEY } from "@/lib/store";
 import localforage from "localforage";
 import { defaultConfigs } from "@/lib/constants";
@@ -61,7 +62,7 @@ function AppScreenshotGeneratorContent() {
   // Collapsible panel states (from store)
   const openPanels = useAppStore((s) => s.openPanels);
   const setOpenPanels = useAppStore((s) => s.setOpenPanels);
-  const panelKeys = ["device", "marketing", "upload", "overlays", "deviceSettings"] as const;
+  const panelKeys = ["device", "marketing", "upload", "overlays", "deviceSettings", "backgroundSettings"] as const;
   const accordionValues = panelKeys.filter((k) => openPanels[k]);
   const handleAccordionChange = (values: string[]) => {
     const next = { ...openPanels } as typeof openPanels;
@@ -84,7 +85,7 @@ function AppScreenshotGeneratorContent() {
       if (!st) return true;
       if (st.activeIndex !== 0) return false;
       if (Array.isArray(st.uploadedImages) && st.uploadedImages.length > 0) return false;
-      const defaultPanels = { device: true, marketing: true, upload: true, overlays: false, deviceSettings: false };
+      const defaultPanels = { device: true, marketing: true, upload: true, overlays: false, deviceSettings: false, backgroundSettings: false };
       if (JSON.stringify(st.openPanels || {}) !== JSON.stringify(defaultPanels)) return false;
       const screens = st.screens || [];
       if (!Array.isArray(screens) || screens.length !== 1) return false;
@@ -267,6 +268,7 @@ function AppScreenshotGeneratorContent() {
             <TextsAccordion />
             <UploadAccordion />
             <OverlaysAccordion />
+            <BackgroundSettingsAccordion />
             <DeviceSettingsAccordion />
           </Accordion>
         </div>
