@@ -29,19 +29,19 @@ const jetbrainsMono = JetBrains_Mono({
 
 // Enhanced metadata for SEO
 export const metadata: Metadata = {
-  metadataBase: new URL("https://storesnaps.com"),
+  metadataBase: new URL("https://appscreens.studioapp.io"),
   title:
-    "App Store Screenshot Generator | No account required. It’s fast & free.",
+    "App Store Screenshot Generator | It’s fast & free. | No account required.",
   description:
-    "Create beautiful app store screenshots for iOS and Android in minutes. No design skills needed. Optimize your App Store and Google Play store listings.",
+    "[Opensource] Create beautiful app store screenshots for iOS and Android in minutes. No design skills needed. Optimize your App Store and Google Play store listings.",
   keywords:
     "app screenshots, app store screenshots, play store screenshots, screenshot generator",
   openGraph: {
     title:
       "App Store Screenshot Generator | No account required. It’s fast & free.",
     description:
-      "Create beautiful app store screenshots for iOS and Android in minutes. No design skills needed. Optimize your App Store and Google Play store listings.",
-    url: "https://storesnaps.com",
+    "[Opensource] Create beautiful app store screenshots for iOS and Android in minutes. No design skills needed. Optimize your App Store and Google Play store listings.",
+    url: "https://appscreens.studioapp.io",
     siteName: "App Store Screenshot Generator",
     images: [
       {
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   alternates: {
-    canonical: "https://storesnaps.com",
+    canonical: "https://appscreens.studioapp.io",
   },
 };
 
@@ -77,7 +77,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-theme="underdragon">
+    <html lang="en" data-theme="underdragon" suppressHydrationWarning>
       <head>
         <link
           rel="apple-touch-icon"
@@ -119,6 +119,7 @@ export default function RootLayout({
         />
       </head>
       <body
+        suppressHydrationWarning
         className={`${inter.variable} ${dmSans.variable} ${outfit.variable} ${jetbrainsMono.variable} antialiased bg-base-100 text-base-content`}
       >
         <Toaster position="top-center" />

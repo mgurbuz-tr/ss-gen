@@ -1,4 +1,4 @@
-/* DaisyUI tema CSS'i kaldırıldı; tema Tailwind config'te tanımlı */
+/* DaisyUI theme CSS removed; theme defined in Tailwind config */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

@@ -645,7 +645,7 @@ const ScreenshotGenerator = ({
 
       {screenshotImage && (
         <div className="w-full">
-          <canvas ref={displayCanvasRef} className="w-full h-auto max-w-full max-h-[60vh] object-contain" />
+          <canvas ref={displayCanvasRef} className="w-full h-auto max-w-full max-h-[40vh] object-contain" />
         </div>
       )}
     </div>

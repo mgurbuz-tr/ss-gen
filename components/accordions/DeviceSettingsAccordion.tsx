@@ -3,10 +3,10 @@
 import { AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { Input } from "@/components/ui/input";
 import { Slider } from "@/components/ui/slider";
-import { deviceDimensions } from "@/lib/constants";
+import { canvasDimensions } from "@/lib/constants";
 import { useAppStore } from "@/lib/store";
 
-type DeviceType = keyof typeof deviceDimensions;
+type DeviceType = keyof typeof canvasDimensions;
 
 export default function DeviceSettingsAccordion() {
   const activeScreen = useAppStore((s) => s.screens[s.activeIndex]);
@@ -68,8 +68,8 @@ export default function DeviceSettingsAccordion() {
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">Device Position: {bezelTopDistance}px</label>
             <Slider
-              min={-deviceDimensions[deviceType].height / 2}
-              max={deviceDimensions[deviceType].height / 2}
+              min={-canvasDimensions[deviceType].height / 2}
+              max={canvasDimensions[deviceType].height / 2}
               value={[bezelTopDistance]}
               onValueChange={(v) => onPatch({ bezelTopDistance: v[0] })}
             />
